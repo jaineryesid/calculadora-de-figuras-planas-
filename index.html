@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Configuración de caracteres -->
+    <meta charset="UTF-8">
+
+    <!-- Adaptación para dispositivos móviles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título que aparece en la pestaña del navegador -->
+    <title>Calculadora de Áreas y Perímetros</title>
+
+    <!-- Enlace al archivo de estilos CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO PRINCIPAL -->
+    <header>
+        <!-- Título visible de la página -->
+        <h1>Calculadora de Área y Perímetro de Figuras Planas</h1>
+    </header>
+
+    <!-- CONTENEDOR PRINCIPAL EN FORMA DE GRID -->
+    <main class="container">
+
+        <!-- COLUMNA 1: FÓRMULAS -->
+        <section class="col formulas">
+            <h2>Fórmulas</h2>
+
+            <!-- Texto que se actualiza según la figura -->
+            <p id="formulasTexto">
+                Selecciona una figura para ver la fórmula.
+            </p>
+        </section>
+
+        <!-- COLUMNA 2: CALCULADORA -->
+        <section class="col calculadora">
+            <h2>Calculadora</h2>
+
+            <!-- Selector de figuras -->
+            <label for="figura">Seleccione una figura:</label>
+            <select id="figura">
+                <option value="">-- Elegir figura --</option>
+                <option value="cuadrado">Cuadrado</option>
+                <option value="rectangulo">Rectángulo</option>
+                <option value="triangulo">Triángulo</option>
+                <option value="circulo">Círculo</option>
+            </select>
+
+            <!-- Aquí se generan dinámicamente los inputs -->
+            <div id="inputs"></div>
+
+            <!-- Botón para realizar el cálculo -->
+            <button id="calcular">Calcular</button>
+
+            <!-- Sección de resultados -->
+            <h3>Resultado:</h3>
+            <p id="resultado"></p>
+        </section>
+
+        <!-- COLUMNA 3: ASISTENTE -->
+        <section class="col asistente">
+            <h2>Jainer – Tu Asistente</h2>
+
+            <!-- Información explicativa de la figura -->
+            <div id="asistenteTexto">
+                <p>Selecciona una figura para ver su explicación.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        Creado por Jainer Yesid Argumedo Oyola — Análisis y Desarrollo de Software — Ficha 3186631
+    </footer>
+
+    <!-- Enlace al archivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

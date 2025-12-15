@@ -1,0 +1,55 @@
+/* Estilos generales */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: white; /* Sin fondo como pediste */
+}
+
+/* Título centrado */
+header {
+    background: #0084ff;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+/* Contenedor de 3 columnas */
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1fr; /* Fórmulas | Calculadora | Asistente */
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Columnas */
+.col {
+    background: #f2f2f2;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 5px #000000;
+}
+
+/* Botón */
+button {
+    margin-top: 15px;
+    padding: 10px;
+    width: 100%;
+    background: #002fff;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #a30000;
+}
+
+/* Footer */
+footer {
+    margin-top: 20px;
+    background: #0084ff;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
